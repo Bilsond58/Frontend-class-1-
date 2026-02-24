@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Design</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(217, 205, 213);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+
+  .form-box {
+    background-color: rgb(79, 224, 224);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+
+  input {
+    padding: 5px;
+    margin-bottom: 10px;
+    width: 200px;
+  }
+
+  input[type="submit"] {
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  input[type="submit"]:hover {
+    background-color: gray;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+  <form action="submit_form.php" method="post">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br>
+
+    <label>Company Name:</label><br>
+    <input type="text" name="company" required><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" required><br>
+
+    <input type="submit" value="Submit">
+
+  </form>
+</div>
+
+</body>
+</html>
